@@ -1,4 +1,4 @@
-# eventGuests
+eventGuests
 
 ***
 finalise requirements of this task
