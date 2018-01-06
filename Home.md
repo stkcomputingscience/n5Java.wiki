@@ -6,16 +6,17 @@
 1. eventBadge
 1. eventGuests
 1. eventLive
-1. Welcome
-1. WiFi
-1. Bird
-1. 24time
-1. Guess
-1. Session
-1. Sales
-1. liveDemo
-1. Graph
-1. Random
+1. eventWelcome
+1. eventBird
+1. event24time
+1. eventSales
+1. eventSuite
+1. eventWiFi
+1. eventGuess
+1. eventSession
+1. eventDemo
+1. eventGraph
+1. eventSecurity
 
 ### array projects
 1. monsterHunt
